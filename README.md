@@ -35,7 +35,7 @@ This project is a Qt C++ application that captures video in real-time using Open
 
 # Output
 
-(Add screenshot here)
+![Video Capture Output](SnapShot.png)
 
 # Author
 
